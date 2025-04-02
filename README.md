@@ -6,13 +6,17 @@ Ignacio Belmar Estañ
 Marta Penalva Box
 Jenny Yang
 Sergio Llopis Mas
-Álvaro Molina Martín
+ÁlvaroMolina Martín
+
 
 /*  Description  */
+
 Hadazon is a web application that allows users to browse, purchase, and sell a wide variety of products.
 The platform aims to provide a seamless shopping experience with features such as product categories, shopping carts, secure payments, order tracking, and user reviews.
 
+
 /*  Public part  */
+
 Catalog of Products: 
 Filter products:
 Most bought products:
@@ -21,14 +25,18 @@ Social Media:
 Compare products:
 Register / Log in:
 
+
 /*  Public EN list  */
+
 ENProduct
 ENBusiness
 ENCategory
 ENContact
 ENSocialMedia
 
+
 /*  Private part  */
+
 Add products to wishlist:
 Add products to cart:
 Proceed to checkout:
@@ -38,7 +46,9 @@ Edit user information:
 View all orders:
 Return products:
 
+
 /*  Private EN list  */
+
 ENUser
 ENOrder
 ENCart
@@ -50,7 +60,9 @@ ENWishList
 ENDiscount
 ENDeliveryMethod
 
+
 /*  Possible Improvements  */
+
 Add subscription premium and catalog with special offers.
 Flash offerts.
 Notification about delivery.
