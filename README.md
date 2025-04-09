@@ -21,6 +21,10 @@ Sergio Llopis Mas 54799425Q
 Hadazon is a web application that allows users to browse, purchase, and sell a wide variety of products.
 The platform aims to provide a seamless shopping experience with features such as product categories, shopping carts, secure payments, order tracking, and user reviews.
 
+----------
+
+LINK TO DATABASE DIAGRAM: https://lucid.app/lucidchart/67ce8a9d-ac47-49b3-96b8-02f88e2131f7/edit?viewport_loc=-197%2C-40%2C3188%2C1580%2C0_0&invitationId=inv_6df8b9af-18d9-4f35-9d43-006a5787736c
+
 ----------------
 /*  Public part  */
 
@@ -60,8 +64,7 @@ String: name
 String: description
 
 ENContact:
-Int: id
-string: name
+string: country
 Int: telephone
 String: email
 
