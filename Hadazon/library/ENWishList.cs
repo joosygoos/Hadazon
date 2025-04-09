@@ -1,6 +1,6 @@
 ﻿namespace library
 {
-    public class Class1
+    public class ENWishList
     {
 
     }
