@@ -15,13 +15,13 @@ Sergio Llopis Mas 54799425Q
 Álvaro Molina Martín  55175773S
 
 
-
+-------------
 /*  Description  */
 
 Hadazon is a web application that allows users to browse, purchase, and sell a wide variety of products.
 The platform aims to provide a seamless shopping experience with features such as product categories, shopping carts, secure payments, order tracking, and user reviews.
 
-
+----------------
 /*  Public part  */
 
 Catalog of Products: Page that shows the available products for sale.
@@ -39,7 +39,7 @@ Compare products: Option to compare products and show their differences.
 Register / Log in: Create an account or log into your account.
 
 
-
+---------------------
 /*  Public EN list  */
 ENProduct: 
 int: id
@@ -74,11 +74,9 @@ String: name
 String: username
 String: password
 
-
+----------------------
 
 /*  Private part  */
-
-----------
 
 USER
 
@@ -142,7 +140,7 @@ ENDiscount: int: code, int: percentage
 ENDeliveryMethod: int: code, ENOrder: order, ENUser: user.
 
 
-
+---------------------
 /*  Possible Improvements  */
 
 Add subscription premium and catalog with special offers.
