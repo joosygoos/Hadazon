@@ -1,6 +1,6 @@
 /*  Group components  */
 
-Daniel Gómez Nueda	54204661D
+Daniel Gómez Nueda	54204661D  (coordinator)
 
 Triana Jimenez Molina  50510944T
 
