@@ -67,8 +67,7 @@ String: email
 
 ENSocialMedia:
 String: name
-String: username
-String: password
+String: url
 
 ----------------------
 
