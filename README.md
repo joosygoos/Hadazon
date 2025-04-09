@@ -78,6 +78,8 @@ String: password
 
 /*  Private part  */
 
+USER
+
 Add products to wishlist: Option to keep a record of the user would like to buy later on.
 
 Add products to cart:	Allows the user to add a product to a list of products that they are going to buy.
@@ -93,6 +95,14 @@ Edit user information:	Option to change the details of the account.
 View all orders: Section that shows a record of all the orders the user has made.
 
 Return products: Page to process the return of products the user has previously bought.
+
+SUPPLIER
+
+...
+
+ADMIN
+
+...
 
 
 /*  Private EN list  */
