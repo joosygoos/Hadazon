@@ -89,7 +89,6 @@ View all orders: Section that shows a record of all the orders the user has made
 
 Return products: Page to process the return of products the user has previously bought.
 
----------
 
 SUPPLIER
 
@@ -97,9 +96,6 @@ Management of products: allows the supplier to add, modify and delete products.
 
 Metrics: allows to show different metrics like most sold products, number of sales, top 10 customers, most valuated products. Obviosuly from your supplier account.
 
-
-
----------
 
 ADMIN
 
