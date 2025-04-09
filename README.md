@@ -78,6 +78,8 @@ String: password
 
 /*  Private part  */
 
+----------
+
 USER
 
 Add products to wishlist: Option to keep a record of the user would like to buy later on.
@@ -85,8 +87,6 @@ Add products to wishlist: Option to keep a record of the user would like to buy 
 Add products to cart:	Allows the user to add a product to a list of products that they are going to buy.
 
 Proceed to checkout:	Page where the user can review the cart, specify a payment method and complete the purchase .
-
-Help assistant: Virtual assistant that helps users with any issue they may have to improve their experience. 
 
 Make a comment: Allows users to share their opinion about a product.
 
@@ -96,13 +96,27 @@ View all orders: Section that shows a record of all the orders the user has made
 
 Return products: Page to process the return of products the user has previously bought.
 
+---------
+
 SUPPLIER
 
-...
+Management of products: allows the supplier to add, modify and delete products.
+
+Metrics: allows to show different metrics like most sold products, number of sales, top 10 customers, most valuated products. Obviosuly from your supplier account.
+
+
+
+---------
 
 ADMIN
 
-...
+Management of suppliers: can add and delete suppliers (Only way to create a supplier).
+
+Management of users: can access to all users and their orders, wishlists, personal data. Can also delete users account.
+
+Creation of discount codes: can create, modify and delete discount codes.
+
+
 
 
 /*  Private EN list  */
@@ -123,7 +137,7 @@ ENComment: int:id, ENUser: user, ENProduct: product.
 
 ENWishList: int: code, ENUser: user.
 
-ENDiscount: int: code, ENOrder: order
+ENDiscount: int: code, int: percentage
 
 ENDeliveryMethod: int: code, ENOrder: order, ENUser: user.
 
@@ -132,7 +146,15 @@ ENDeliveryMethod: int: code, ENOrder: order, ENUser: user.
 /*  Possible Improvements  */
 
 Add subscription premium and catalog with special offers.
+
 Flash offerts.
+
 Notification about delivery.
+
 Event calendar.
+
 Double authenticator.
+
+Direct communication between supplier and user for problems.
+
+Help assistant: Virtual assistant that helps users with any issue they may have to improve their experience. 
