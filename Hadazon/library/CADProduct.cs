@@ -20,11 +20,6 @@ namespace library
 
         public bool Read(ENProduct en) { }
 
-        public bool ReadFirst(ENProduct en) { }
-
-        public bool ReadNext(ENProduct en) { }
-
-        public bool ReadPrev(ENProduct en) { }
 
 
     }

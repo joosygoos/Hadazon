@@ -42,13 +42,5 @@ namespace library
 
         public bool Read() { }
 
-        public bool ReadFirst() { }
-
-        public bool ReadNext() { }
-
-
-        public bool ReadPrev() { }
-
-
     }
 }

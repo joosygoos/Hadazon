@@ -19,12 +19,5 @@ namespace library
 
         public bool Read(ENCategory en) { }
 
-        public bool ReadFirst(ENCategory en) { }
-
-        public bool ReadNext(ENCategory en) { }
-
-        public bool ReadPrev(ENCategory en) { }
-
-
     }
 }

@@ -20,13 +20,5 @@ namespace library
 
         public bool Read(ENBrand en) { }
 
-        public bool ReadFirst(ENBrand en) { }
-
-        public bool ReadNext(ENBrand en) { }
-
-
-        public bool ReadPrev(ENBrand en) { }
-
-
     }
 }

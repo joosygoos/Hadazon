@@ -8,5 +8,27 @@ namespace library
 {
     internal class CADWishList
     {
+        public CADWishList()
+        {
+        }
+
+        public bool Create(ENWishList en)
+        {
+            return true;
+        }
+
+        public bool Update(ENWishList en)
+        {
+            return true;
+        }
+
+        public bool Delete(ENWishList en)
+        {
+            return true;
+        }
+        public bool Read(ENWishList en)
+        {
+            return true;
+        }
     }
 }
