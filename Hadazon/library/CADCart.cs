@@ -20,10 +20,9 @@ namespace library
 
         public bool Read(ENCart en) { }
 
-        public bool ReadFirst(ENCart en) { }
+        public bool proceedToCheckout(ENCart en) { }
 
-        public bool ReadNext(ENCart en) { }
-
-        public bool ReadPrev(ENCart en) { }
+        public bool addProductToCart(ENCart en) { }
+        public bool deleteProductFromCart(ENCart en) { }
     }
 }

@@ -20,10 +20,6 @@ namespace library
 
         public bool Read(ENSocialMedia en) { }
 
-        public bool ReadFirst(ENSocialMedia en) { }
-
-        public bool ReadNext(ENSocialMedia en) { }
-
-        public bool ReadPrev(ENSocialMedia en) { }
+      
     }
 }

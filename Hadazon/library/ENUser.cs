@@ -48,11 +48,7 @@ namespace library
         public bool Delete() { }
 
         public bool Read() { }
-
-        public bool ReadFirst() { }
-
-        public bool ReadNext() { }
-
-        public bool ReadPrev() { }
+        
+        public bool addRatingToProduct() { }
     }
 }

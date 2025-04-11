@@ -19,11 +19,7 @@ namespace library
         public bool Delete(ENOrder en) { }
 
         public bool Read(ENOrder en) { }
-
-        public bool ReadFirst(ENOrder en) { }
-
-        public bool ReadNext(ENOrder en) { }
-
-        public bool ReadPrev(ENOrder en) { }
+        
+        public addDiscountCode(ENOrder en) { }
     }
 }

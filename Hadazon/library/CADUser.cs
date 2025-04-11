@@ -23,12 +23,8 @@ namespace library
         public bool Delete(ENUser en) { }
 
         public bool Read(ENUser en) { }
-
-        public bool ReadFirst(ENUser en) { }
-
-        public bool ReadNext(ENUser en) { }
-
-        public bool ReadPrev(ENUser en) { }
+        
+        public bool addRatingToProduct(ENUser en) { }
 
     }
 }
