@@ -8,5 +8,14 @@ namespace library
 {
     internal class CADDiscount
     {
+       public CADDiscount()
+        {
+
+        }
+        public bool Create(ENDiscount en) { return true; }
+        public bool Update(ENDiscount en) { return true; }
+        public bool Delete(ENDiscount en) { return true; }
+        public bool Read(ENDiscount en) { return true; }
+
     }
 }
