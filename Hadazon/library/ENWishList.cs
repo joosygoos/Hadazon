@@ -47,5 +47,13 @@ namespace library
             return true;
         }
 
+        public bool addProductToWishList()
+        {
+            return true;
+        }
+        public bool deleteProductFromWishList()
+        {
+            return true;
+        }
     }
 }

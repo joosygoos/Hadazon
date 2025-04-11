@@ -10,7 +10,9 @@ namespace library
     {
         private String name;
         private String url;
-        
+        private string username;
+        private string password;
+
         public String Name
         {
             get { return name; }
@@ -22,6 +24,18 @@ namespace library
             get { return url; }
             set { url = value; }
         }
+        public string Username
+        {
+            get { return username; }
+            set { username = value; }
+        }
+        public string Password
+        {
+            get { return password; }
+            set { password = value; }
+        }
+
+
         public ENSocialMedia()
         {
 

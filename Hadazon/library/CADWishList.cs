@@ -30,5 +30,16 @@ namespace library
         {
             return true;
         }
+
+        public bool deleteProductFromWishlist(ENWishList en)
+        {
+            return true;
+        }
+
+        public bool addProductToWishlist(ENWishList en)
+        {
+            return true;
+        }
+
     }
 }
