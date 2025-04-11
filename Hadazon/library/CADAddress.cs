@@ -18,13 +18,5 @@ namespace library
         public bool Update(ENAddress en) { }
         public bool Delete(ENAddress en) { }
         public bool Read(ENAddress en) { }
-        public bool ReadFirst(ENAddress en) { }
-        public bool ReadNext(ENAddress en) { }
-        public bool ReadPrev(ENAddress en) { }
-
-
     }
-
-
-
 }

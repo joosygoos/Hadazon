@@ -17,11 +17,5 @@ namespace library
         public bool Delete(ENOrderLine en) { }
 
         public bool Read(ENOrderLine en) { }
-
-        public bool ReadFirst(ENOrderLine en) { }
-
-        public bool ReadNext(ENOrderLine en) { }
-
-        public bool ReadPrev(ENOrderLine en) { }
     }
 }

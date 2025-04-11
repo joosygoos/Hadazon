@@ -17,13 +17,6 @@ namespace library
         public bool Delete(ENRating en) { }
        
         public bool Read(ENRating en) { }
-        
-        public bool ReadFirst(ENRating en) { }
-     
-        public bool ReadNext(ENRating en) { }
-        
-        public bool ReadPrev(ENRating en) { }
-        
 
     }
 }
