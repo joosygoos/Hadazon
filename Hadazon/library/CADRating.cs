@@ -10,19 +10,19 @@ namespace library
     {
         public CADRating() { }
         private string constring;
-        public bool Create(ENComment en) { }
+        public bool Create(ENRating en) { }
       
-        public bool Update(ENComment en) { }
+        public bool Update(ENRating en) { }
         
-        public bool Delete(ENComment en) { }
+        public bool Delete(ENRating en) { }
        
-        public bool Read(ENComment en) { }
+        public bool Read(ENRating en) { }
         
-        public bool ReadFirst(ENComment en) { }
+        public bool ReadFirst(ENRating en) { }
      
-        public bool ReadNext(ENComment en) { }
+        public bool ReadNext(ENRating en) { }
         
-        public bool ReadPrev(ENComment en) { }
+        public bool ReadPrev(ENRating en) { }
         
 
     }

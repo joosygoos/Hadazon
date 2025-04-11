@@ -4,11 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-ENComment: int:id ENUser: user ENProduct: product
 
 namespace library
 {
-    internal class ENComment
+    internal class ENRating
     {
         private int id;
         private ENUser user;
@@ -41,8 +40,8 @@ namespace library
             set { date = value; }
         }
 
-        public ENComment() { }
-        public ENComment(int id, ENUser user, ENProduct product, string comment, DateTime date) { }
+        public ENRating() { }
+        public ENRating(int id, ENUser user, ENProduct product, string comment, DateTime date) { }
 
         public bool Create() { }
 
