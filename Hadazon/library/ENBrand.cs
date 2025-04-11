@@ -10,6 +10,7 @@ namespace library
     {
         private int id;
         private string name;
+        private int quality;
 
         public int ID {
             get { return id; }
@@ -19,6 +20,12 @@ namespace library
         public string Name {
             get { return name; }
             set { name = value; }
+        }
+
+        public int Quality
+        {
+            get { return quality; }
+            set { quality = value; }
         }
 
         public ENBrand(){}
@@ -34,15 +41,6 @@ namespace library
         public bool Delete() { }
 
         public bool Read() { }
-
-        public bool ReadFirst() { }
-
-        public bool ReadNext() { }
-
-
-        public bool ReadPrev() { }
-       
-
 
     }
 }

@@ -20,13 +20,5 @@ namespace library
 
         public bool Read(ENContact en) { }
 
-        public bool ReadFirst(ENContact en) { }
-
-        public bool ReadNext(ENContact en) { }
-
-
-        public bool ReadPrev(ENContact en) { }
-
-
     }
 }

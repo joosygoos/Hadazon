@@ -11,9 +11,12 @@ namespace library
         private int id;
         private string name;
         private float price;
-        private int category_id;
+        private ENCategory category;
         private string description;
-        private int brand_id;
+        private ENBrand brand;
+        private string photoPath;
+        private ENSize size;
+        private ENSupplier supplier;
 
         public int Id
         {
@@ -33,10 +36,10 @@ namespace library
             set { price = value; }
         }
 
-        public int Category_id
+        public ENCategory Category
         {
-            get { return category_id; }
-            set { category_id = value; }
+            get { return category; }
+            set { category = value; }
         }
 
         public string Description
@@ -45,10 +48,29 @@ namespace library
             set { description = value; }
         }
 
-        public int Brand_id
+        public ENBrand Brand
         {
-            get { return brand_id; }
-            set { brand_id = value; }
+            get { return brand; }
+            set { brand = value; }
+        }
+
+        public string PhotoPath
+        {
+            get { return photoPath; }
+            set { photoPath = value; }
+
+        }
+
+        public ENSize size
+        {
+            get { return size; }
+            set { size = value; }
+        }
+
+        public ENSupplier supplier
+        {
+            get { return supplier}
+            set { supplier = value; }
         }
 
         public ENProduct() { }
@@ -62,14 +84,6 @@ namespace library
         public bool Delete() { }
 
         public bool Read() { }
-
-        public bool ReadFirst() { }
-
-        public bool ReadNext() { }
-
-        public bool ReadPrev() { }
-
-
 
     }
 }
