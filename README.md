@@ -48,29 +48,43 @@ Register / Log in: Create an account or log into your account.
 
 ENProduct: 
 int: id
-String: name
+string: name
 float: price
-int: category_id
-String: description
-int: brand_id
+string: description
+int: stock
+string: photoPath
+ENBrand: brand  (FK)
+ENCategory: category  (FK)
+ENSize: size  (FK)
+ENSupplier: supplier  (FK)
 
 ENBrand:
 Int: id
-String: name
+string: name
+int: quality
 
 ENCategory:
-Int: id
-String: name
-String: description
+int: id
+string: name
+string: description
 
 ENContact:
-string: country
-Int: telephone
-String: email
+ENCountry: country
+string: email
+int: telephone
 
 ENSocialMedia:
-String: name
-String: url
+string: name
+string: url
+string: username
+string: password
+
+ENCountry:
+string: name
+
+ENSize:
+char: size
+string: description
 
 ----------------------
 
@@ -117,12 +131,13 @@ String: email
 string:name
 string:password
 DateTime:creationDate
+ENCart: userCart  (FK)
+List<ENWishlist>: wishlists  (FK)
 
 ENSupplier:
 Int: id
 String: email
-String: full_name
-String: country
+String: fullName
 String: password
 
 ENAdmin:
@@ -131,48 +146,40 @@ String: password
 
 ENAddress:
 int: id
-string: country
 string: city
 string: street
 int: number
 int: door
 int: postal_code
+string: country  (FK)
 
 ENOrder:
 int:numOrder
-ENUser:user
 DateTime:orderDate
-List<ENProduct>: product_list
 float: total_price
+ENUser:user  (FK)
+List<ENProduct>: product_list  (FK)  -->  Each product will be an OrderLine
+ENDiscount: discount_code (FK)
+ENDeliveryMethod: deliveryMethod_id  (FK)
 
 ENCart:
 int:code
-ENUser:user
-List<ENProduct>: product_list
-float:total_price
+float:totalPrice
+ENUser:user  (FK)
+List<ENProduct>: product_list  (FK)
 
-ENReceipt:
-int:code
-int:price
-List<ENProduct>: products
-
-ENOrderLine:
+ENRating:
 int:id
-ENOrder: order
-ENProduct: product 
-int: amount
-int: totalPrice
-
-ENComment:
-int:id
-ENUser: user
-ENProduct: product
+int: rate
+string: comment
+ENUser: user  (FK)
+ENProduct: product  (FK)
 
 ENWishList:
-ENUser: user
 String: name
-List<ENProduct>: product_list
 int: numProducts
+List<ENProduct>: product_list  (FK)
+ENUser: user  (FK)
 
 ENDiscount:
 int: code
