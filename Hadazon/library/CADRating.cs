@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace library
 {
-    internal class CADComment
+    internal class CADRating
     {
-        public CADComment() { }
+        public CADRating() { }
         private string constring;
         public bool Create(ENComment en) { }
       
