@@ -25,7 +25,7 @@ The platform aims to provide a seamless shopping experience with features such a
 
 LINK TO DATABASE DIAGRAM: https://lucid.app/lucidchart/67ce8a9d-ac47-49b3-96b8-02f88e2131f7/edit?viewport_loc=-197%2C-40%2C3188%2C1580%2C0_0&invitationId=inv_6df8b9af-18d9-4f35-9d43-006a5787736c
 ----------------
-Databse diagram file is called: "Hadazon-DB-diagram.pdf" and it is located at the root of the project
+Database diagram file is called: "Hadazon-DB-diagram.pdf" and it is located at the root of the project
 ----------------
 /*  Public part  */
 
